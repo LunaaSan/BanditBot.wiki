@@ -1,1 +1,1 @@
-© 2022 Saturn Security               | [Copyright](https://github.com/LunaaSan/BanditBot/wiki/Copyright) . [Credits](https://github.com/LunaaSan/BanditBot/wiki/Credits)
+© 2022 Saturn Security               | [Copyright](https://github.com/LunaaSan/BanditBot/wiki/Copyright)  [Credits](https://github.com/LunaaSan/BanditBot/wiki/Credits)
