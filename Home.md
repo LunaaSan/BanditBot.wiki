@@ -7,7 +7,7 @@ BanditBot Website > Click me
 
 
 ## Directories
-* Copyright/License > Click me
+* Copyright/License > [Click Me](https://github.com/LunaaSan/BanditBot/wiki/Copyright)
 * Commands > Click me
 * Examples > Click me
 * How to setup > Click me
